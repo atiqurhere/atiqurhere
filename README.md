@@ -1,12 +1,13 @@
-<h1 align="center">Hi 👋, I'm Sumon</h1>
+<h1 align="center">Hi 👋, I'm Md. Atiqur Rahman (Sumon)</h1>
 <h3 align="center">🚀 Aspiring Computer Science student | Tech Enthusiast | Lifelong Learner</h3>
 
 ---
 
 ### 🌟 About Me
-- 🎓 Preparing for **BSc in Computer Science (UK, 2025)**
+- 🎓 Living at **London, UK (Sep, 2025)**
+- 📚 Currently studying at **Ravensbourne University London**
+- 👩‍🎓 Subject at University: **BSc Hons in Computer Science**
 - 💻 Passionate about **Web Development, Games, and AI**
-- 📚 Currently preparing for **IELTS** & coding projects
 - 🌍 Love exploring **new tech & global opportunities**
 - ⚡ Fun fact: I believe **“every bug teaches something new.”**
 
@@ -35,11 +36,10 @@
 <p align="center">
   <a href="mailto:atiqur.dev404@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://linkedin.com/in/atiqur404"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://twitter.com/yourprofile"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"></a>
   <a href="https://instagram.com/_ahmedsumon91"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://facebook.com/ahmed.sumon91"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"></a>
 </p>
 
 ---
 
 ⭐️ From [atiqurhere](https://github.com/atiqurhere)
-\]
